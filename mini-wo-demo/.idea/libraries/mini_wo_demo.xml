@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="mini-wo-demo">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/mini-wo-demo.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

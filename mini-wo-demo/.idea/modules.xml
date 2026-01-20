@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/execution-service/execution-service.iml" filepath="$PROJECT_DIR$/execution-service/execution-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/integration-service/integration-service.iml" filepath="$PROJECT_DIR$/integration-service/integration-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/master-service/master-service.iml" filepath="$PROJECT_DIR$/master-service/master-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/mini-wo-demo.iml" filepath="$PROJECT_DIR$/.idea/mini-wo-demo.iml" />
+    </modules>
+  </component>
+</project>
